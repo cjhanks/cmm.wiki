@@ -1,6 +1,6 @@
 # cmm
 
-Thanks for coming.
+Thanks for coming.  I hope to make CUDA easier for everyone.
 
 ## Usage Guides
 - [CUDA Tools](cuda-tools) - Basic abstractions over CUDA primitives.
