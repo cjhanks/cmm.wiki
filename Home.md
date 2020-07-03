@@ -3,13 +3,13 @@
 Thanks for coming.
 
 ## Usage Guides
-- [CUDA Tools](cuda-tools)
-- [Memory Management](memory-management)
-- [Matrix Operations](matrix-ops)
-- [cuBLAS Abstraction](cublas)
-- [Signals Processing Algorithms](signals)
-- [In-Process Communication](in-process)
-- [Interprocess Communication](inter-process)
+- [CUDA Tools](cuda-tools) - Basic abstractions over CUDA primitives.
+- [Memory Management](memory-management) - Semantics of memory collection and memory lifetime. 
+- [Matrix Operations](matrix-ops) - Matrix operations.
+- [cuBLAS Abstraction](cublas) - Abstraction over cuBLAS
+- [Signals Processing Algorithms](signals) - Abstraction over cuFFT and various helpers
+- [In-Process Communication](in-process) - Inter-thread communication and stream synchronization.
+- [Interprocess Communication](inter-process) - Inter-process communication and synchronization.
 
 ## Build Guides
 - [Build/Install](build-install)
